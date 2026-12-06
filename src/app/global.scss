@@ -86,10 +86,10 @@ h3 {
 }
 
 .app {
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
+  // min-height: 100vh;
+  // display: flex;
+  // flex-direction: column;
+  // justify-content: space-between;
 }
 
 .container {
@@ -105,13 +105,13 @@ header {
   background-color: #f8f8f8;
 }
 
-.site-header {
-  display: grid;
-  grid-template-columns: 320px minmax(280px, 520px);
-  justify-content: space-between;
-  align-items: center;
-  gap: 24px;
-}
+// .site-header {
+//   display: grid;
+//   grid-template-columns: 320px minmax(280px, 520px);
+//   justify-content: space-between;
+//   align-items: center;
+//   gap: 24px;
+// }
 
 .header-logo {
   display: inline-flex;
@@ -119,7 +119,9 @@ header {
 
 .header-search {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) auto;
+  grid-auto-flow: column;
+    align-items: center;
+  // grid-template-columns: minmax(0, 1fr) auto;
   width: 100%;
 }
 
@@ -152,6 +154,7 @@ header {
   border-top: 1px solid #ededed;
   border-bottom: 1px solid #ededed;
   padding: 10px 20px;
+  margin-bottom: 20px;
 }
 
 .card-categories {
@@ -167,10 +170,22 @@ header {
 .catalog-categories {
   display: flex;
   gap: 20px;
+  flex-wrap: wrap;
   justify-content: center;
   // flex-direction: column;
   padding-top: 30px;
 }
+
+// @media (max-width: 768px) {
+//   .catalog-categories {
+//   display: flex;
+  
+//   gap: 20px;
+//   justify-content: center;
+//   // flex-direction: column;
+//   padding-top: 30px;
+// }
+// }
 
 .catalog-products {
   display: flex;
@@ -406,10 +421,10 @@ footer {
 }
 
 @media (max-width: 768px) {
-  .site-header {
-    grid-template-columns: 1fr;
-    justify-items: center;
-  }
+  // .site-header {
+  //   grid-template-columns: 1fr;
+  //   justify-items: center;
+  // }
 
   .header-search {
     max-width: 520px;

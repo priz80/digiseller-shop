@@ -38,16 +38,18 @@ export default function RootLayout({
     <html lang="ru" data-scroll-behavior="smooth">
       <body>
         <div className="app">
+          <Header />
+          <MenuItems />
           <div className="container">
-            <Header />
-            <MenuItems />
+            {/* <Header /> */}
+            {/* <MenuItems /> */}
             {children}
           </div>
           <CookieBanner />
           <YandexMetrika counterId={YM_ID} />
-          <div className="container">
+
             <Footer />
-          </div>
+
         </div>
       </body>
     </html>
